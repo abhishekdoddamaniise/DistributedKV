@@ -1,0 +1,11 @@
+# Build directory
+build/
+
+# Compiled executable
+distributed_kv
+
+# Object files
+*.o
+
+# Debug files
+*.out
